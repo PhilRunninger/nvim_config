@@ -28,7 +28,7 @@ for k,v in pairs({
         undofile = true,
         wildignore = {'*.a', '*.o', '*.beam', '*.bmp', '*.gif', '*.jpg', '*.ico', '*.png', '.DS_Store', '.git'},
         wildignorecase = true,
-        winborder = 'bold',
+        winborder = 'solid',
         winminheight = 0,
         winminwidth = 0,
     }) do
